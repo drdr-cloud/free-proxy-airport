@@ -7,8 +7,24 @@ unified-delay: true
 tcp-concurrent: true
 global-client-fingerprint: chrome
 generated-by: free-proxy-airport-v7
-generated-at: '2026-11-28T17:57:44.624194+00:00'
+generated-at: '2026-11-28T23:28:17.906128+00:00'
 proxies:
+- name: 🇭🇰 香港 | HKG 4
+  server: 47.86.90.31
+  port: 443
+  type: vmess
+  uuid: 234a8041-2b4d-44a3-a8d8-523cbfd58dc4
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+  servername: bywxdhirqkjj8xaz.v.3dns.vip
+  network: ws
+  ws-opts:
+    path: /ws-vmess
+    headers:
+      Host: bywxdhirqkjj8xaz.v.3dns.vip
+  udp: true
 - name: 🇭🇰 香港 | HKG 3
   server: free.fugui.lol
   port: 54075
@@ -146,6 +162,19 @@ proxies:
     path: /assets/nlrelay01/
     mode: auto
   udp: true
+- name: 🇳🇱 荷兰 | NLD
+  server: 13.141.36.10
+  port: 443
+  type: vless
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  tls: true
+  reality-opts:
+    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
+    short-id: 361d0dd59c70516f
+  servername: 5d0319t.nl7.h1clayd.click
+  client-fingerprint: chrome
+  network: tcp
+  udp: true
 - name: 🇷🇺 俄罗斯 | RUS 3
   server: sandstone.gerqix.online
   port: 443
@@ -181,6 +210,23 @@ proxies:
     grpc-mode: gun
     grpc-service-name: mobile.api.Event
   udp: true
+- name: 🇩🇪 德国 | DEU 3
+  server: prairie.moltex.click
+  port: 443
+  type: vless
+  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
+  tls: true
+  alpn:
+  - h2
+  - http/1.1
+  servername: alderpond.moltex.click
+  client-fingerprint: firefox
+  network: xhttp
+  xhttp-opts:
+    path: /api/de2/sync
+    host: prairie.moltex.click
+    mode: auto
+  udp: true
 - type: vless
   name: ❓未知丨yoyapai.com (50)
   server: 185.14.29.29
@@ -200,23 +246,6 @@ proxies:
     path: /js/libs
     host: static.gcore.pro
     mode: auto
-- name: 🇩🇪 德国 | DEU 3
-  server: prairie.moltex.click
-  port: 443
-  type: vless
-  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
-  tls: true
-  alpn:
-  - h2
-  - http/1.1
-  servername: alderpond.moltex.click
-  client-fingerprint: firefox
-  network: xhttp
-  xhttp-opts:
-    path: /api/de2/sync
-    host: prairie.moltex.click
-    mode: auto
-  udp: true
 - name: 🇪🇪 爱沙尼亚 | EST
   server: 82.202.182.32
   port: 5269
@@ -269,13 +298,6 @@ proxies:
   client-fingerprint: firefox
   network: tcp
   udp: true
-- name: 🇮🇹 意大利 | ITA
-  server: 202.50.253.27
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 - type: vless
   name: 🇳🇱NL荷兰丨yoyapai.com (2)
   server: 196.245.52.183
@@ -294,8 +316,8 @@ proxies:
   xhttp-opts:
     path: /d20896a4ce30
     mode: auto
-- name: 🇮🇹 意大利 | ITA 5
-  server: 202.50.253.63
+- name: 🇮🇹 意大利 | ITA
+  server: 202.50.253.27
   port: 19999
   type: ss
   cipher: aes-256-gcm
@@ -315,6 +337,13 @@ proxies:
   grpc-opts:
     grpc-mode: gun
     grpc-service-name: mobile.api.Event
+  udp: true
+- name: 🇮🇹 意大利 | ITA 5
+  server: 202.50.253.63
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇮🇹 意大利 | ITA 9
   server: 202.50.253.99
@@ -410,13 +439,6 @@ proxies:
   client-fingerprint: chrome
   network: tcp
   udp: true
-- name: 🇬🇧 英国 | GBR 3
-  server: waic.pro.main.sys-metric-report.com
-  port: 28014
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: abc62f00-95a8-4c2e-a85d-36a2cdc977da
-  udp: true
 - type: ss
   name: ❓未知丨yoyapai.com (2)
   server: 47.254.128.109
@@ -491,6 +513,7 @@ proxy-groups:
 - name: AUTO-FAST
   type: url-test
   proxies:
+  - 🇭🇰 香港 | HKG 4
   - 🇭🇰 香港 | HKG 3
   - 🇭🇰 香港 | HKG
   - 🇺🇸 美国 | USA 3
@@ -502,19 +525,20 @@ proxy-groups:
   - 🇮🇹 意大利 | ITA 4
   - 🇷🇺 俄罗斯 | RUS 2
   - 🇳🇱 荷兰 | NLD 4
+  - 🇳🇱 荷兰 | NLD
   - 🇷🇺 俄罗斯 | RUS 3
   - 🇮🇹 意大利 | ITA 6
   - 🇷🇺 俄罗斯 | RUS
-  - ❓未知丨yoyapai.com (50)
   - 🇩🇪 德国 | DEU 3
+  - ❓未知丨yoyapai.com (50)
   - 🇪🇪 爱沙尼亚 | EST
   - 🇸🇦 SA_46
   - 🇩🇪 德国 | DEU 5
   - 🇩🇪 德国 | DEU 6
-  - 🇮🇹 意大利 | ITA
   - 🇳🇱NL荷兰丨yoyapai.com (2)
-  - 🇮🇹 意大利 | ITA 5
+  - 🇮🇹 意大利 | ITA
   - 🇷🇺 俄罗斯 | RUS 5
+  - 🇮🇹 意大利 | ITA 5
   - 🇮🇹 意大利 | ITA 9
   - 🇩🇪 德国 | DEU 4
   - 🇬🇧 英国 | GBR 2
@@ -523,7 +547,6 @@ proxy-groups:
   - 🇮🇱IL以色列丨yoyapai.com
   - 🇩🇪 德国 | DEU
   - 🇳🇱 荷兰 | NLD 3
-  - 🇬🇧 英国 | GBR 3
   - ❓未知丨yoyapai.com (2)
   - 🇬🇧 英国 | GBR
   - 🇮🇹 意大利 | ITA 3
@@ -536,6 +559,7 @@ proxy-groups:
 - name: HK-POOL
   type: url-test
   proxies:
+  - 🇭🇰 香港 | HKG 4
   - 🇭🇰 香港 | HKG 3
   - 🇭🇰 香港 | HKG
   url: http://www.gstatic.com/generate_204
@@ -543,11 +567,11 @@ proxy-groups:
 - name: JP-POOL
   type: url-test
   proxies:
+  - 🇭🇰 香港 | HKG 4
   - 🇭🇰 香港 | HKG 3
   - 🇭🇰 香港 | HKG
   - 🇺🇸 美国 | USA 3
   - 🇺🇸 美国 | USA 2
-  - 🇩🇪 德国 | DEU 2
   url: http://www.gstatic.com/generate_204
   interval: 120
 - name: US-POOL
@@ -560,14 +584,14 @@ proxy-groups:
 - name: AI-POOL
   type: url-test
   proxies:
+  - ❓未知丨yoyapai.com (2)
   - 🇮🇹 意大利 | ITA 8
+  - 🇮🇹 意大利 | ITA 5
+  - 🇮🇹 意大利 | ITA 4
   - 🇮🇹 意大利 | ITA 6
-  - 🇮🇹 意大利 | ITA 2
-  - 🇮🇹 意大利 | ITA 9
-  - 🇮🇹 意大利 | ITA 7
-  - 🇮🇹 意大利 | ITA 3
-  - ❓未知丨yoyapai.com (10)
   - 🇮🇹 意大利 | ITA
+  - 🇮🇹 意大利 | ITA 9
+  - 🇮🇹 意大利 | ITA 3
   url: http://www.gstatic.com/generate_204
   interval: 120
 - name: FALLBACK
